@@ -1,0 +1,15 @@
+{
+  "source": "NASA POWER",
+  "endpoint": "https://power.larc.nasa.gov/api/temporal/hourly/point",
+  "community": "RE",
+  "parameters": ["ALLSKY_SFC_SW_DWN", "T2M", "WS2M"],
+  "period": {"start": "20140101", "end": "20231231"},
+  "retrieved": "2026-10-03",
+  "notes": "Files store UTC+8 local time; the first and last local days are partial. Downloads were paced by 45 s in code/download_all.py to respect the API rate limit.",
+  "sites": {
+    "Tibet_Lhasa": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS2M&community=RE&longitude=91.1&latitude=29.65&start=20140101&end=20231231&format=JSON",
+    "Jiangsu_Nantong": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS2M&community=RE&longitude=120.89&latitude=31.98&start=20140101&end=20231231&format=JSON",
+    "Sichuan_Chengdu": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS2M&community=RE&longitude=104.06&latitude=30.66&start=20140101&end=20231231&format=JSON",
+    "Gansu_Dunhuang": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS2M&community=RE&longitude=94.66&latitude=40.14&start=20140101&end=20231231&format=JSON"
+  }
+}
